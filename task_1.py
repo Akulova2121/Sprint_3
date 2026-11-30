@@ -40,7 +40,7 @@ class OnlineSalesRegisterCollector:
         for key in self.__name_items:
             if key in self.__item_price:
                 total.append(self.__item_price[key])
-        if len(total) > 10:
+        if self.__number_items > 10:
             return int(sum(total) * 0.9)
         else:
             return sum(total)
